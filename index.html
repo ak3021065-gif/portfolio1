@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aditya | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    color:#fff;
+    background:#020617;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(2,6,23,0.75),rgba(2,6,23,0.85)),
+      url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+}
+
+.hero-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.15);
+    padding:50px;
+    border-radius:25px;
+    text-align:center;
+    animation:fadeUp 1.2s ease;
+}
+
+/* PROFILE IMAGE */
+.hero-card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #38bdf8;
+    margin-bottom:20px;
+}
+
+.hero-card h1{
+    font-size:3rem;
+    font-weight:700;
+    color:#38bdf8;
+}
+
+.hero-card p{
+    margin:15px 0;
+    font-size:1.1rem;
+    color:#e5e7eb;
+}
+
+.hero-card a{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:#020617;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.hero-card a:hover{
+    transform:scale(1.08);
+    background:#0ea5e9;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h2{
+    font-size:2.5rem;
+    color:#38bdf8;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    color:#d1d5db;
+    font-size:1.1rem;
+}
+
+/* ===== CARDS ===== */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 30px rgba(56,189,248,0.4);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+/* ===== CONTACT ===== */
+.contact{
+    text-align:center;
+    font-size:1.1rem;
+    color:#d1d5db;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#020617;
+    text-align:center;
+    padding:20px;
+    color:#94a3b8;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:600px){
+    .hero-card h1{font-size:2.2rem;}
+    .hero-card{padding:35px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-card">
+        <!-- PROFILE IMAGE -->
+        <img src="profile.png" alt="Profile">
+
+        <h1>Aditya Kumar Sah</h1>
+        <p>B.Tech (AI & ML) | Aspiring AI/ML  Engineer</p>
+        <a href="#contact">Contact Me</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+    <div class="title"><h2>About Me</h2></div>
+    <p class="about">
+        I am an AI & ML engineering student with strong interest in programming,
+        problem solving, and modern web technologies. My focus is on building
+        real-world projects and preparing for top tech companies.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section>
+    <div class="title"><h2>Skills</h2></div>
+    <div class="grid">
+        <div class="card">
+            <h3>C Programming</h3>
+            <p>Loops, arrays, functions, pointers, DSA basics</p>
+        </div>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript with responsive design</p>
+        </div>
+        <!-- <div class="card">
+            <h3>AI & ML</h3>
+            <p>Python basics, ML concepts, data handling</p>
+        </div> -->
+        <div class="card">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+    <div class="title"><h2>Projects</h2></div>
+    <div class="grid">
+        <div class="card">
+            <h3>C Logic Programs</h3>
+            <p>Worked on foundational programming exercises including algorithmic number analysis, logical condition handling, loop-based computations, and console pattern design to strengthen problem-solving skills.</p>
+        </div>
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Modern responsive portfolio with glass UI</p>
+        </div>
+        <!-- <div class="card">
+            <h3>Student Survey</h3>
+            <p>Google Form with analysis and charts</p>
+        </div> -->
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="title"><h2>Contact</h2></div>
+    <div class="contact">
+        <p>Email: ak3021065@gmail.com</p>
+        <p>GitHub:<a href="https://github.com/ak3021065-gif" target="_blank">
+    My GitHub Profile
+</a>
+</p>
+        <p>LinkedIn:<a href="https://www.linkedin.com/in/aditya-kumar-sah-728461383/"> My Linkedln Profile</a></p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Aditya Kumar
+</footer>
+
+</body>
+</html>
